@@ -1,1 +1,1 @@
-![A continuous mathematical artwork linking a hammer, decision pathways, optimisation geometry, harmonics and architecture](possibility.gif)
+![An animated mathematical composition: a blue singularity, a branching probability lattice and harmonic waves](possibility.gif)
