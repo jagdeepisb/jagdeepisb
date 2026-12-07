@@ -1,1 +1,1 @@
-![A continuous blue mathematical trajectory through a probability lattice, the cursive words welcome and home, an optimisation surface and harmonic waves](possibility.gif)
+![A continuous blue mathematical animation through a probability lattice, welcome and home in cursive, an optimisation surface, a centred jagdeep signature and harmonic waves](possibility.webp)
