@@ -1,0 +1,35 @@
+name: Refresh the Observatory
+on:
+  schedule:
+    - cron: '17 */3 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'observatory/refresh.mjs'
+      - '.github/workflows/observatory.yml'
+permissions:
+  contents: write
+concurrency:
+  group: observatory-refresh
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: main
+      - name: Test and collect public data
+        run: |
+          node observatory/refresh.mjs --self-test
+          node observatory/refresh.mjs
+      - name: Publish updated snapshot
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add observatory/snapshot.json observatory/dashboard.svg observatory/latest.md
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Refresh public Observatory readings'
+          git push origin HEAD:main
