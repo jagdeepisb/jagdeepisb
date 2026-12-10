@@ -1,4 +1,8 @@
-## Selected projects
+<a href="https://tryeqwitty.com"><img src="assets/eqwitty-wordmark.svg" alt="eqwitty." width="221" height="66"></a>
+
+Research, methodologies and tools for founders and investors.
+
+[**tryeqwitty.com**](https://tryeqwitty.com)
 
 [![Eqwitty Open Diligence Standard: company evidence, research, financial reconciliation, risk and valuation, and evidence-linked assessment.](assets/diligence.svg)](https://github.com/jagdeepisb/tryeqwitty)
 
