@@ -1,5 +1,3 @@
-![A continuous blue mathematical animation through a probability lattice, welcome and home in cursive, an optimisation surface, a centred jagdeep signature and harmonic waves](possibility.webp)
-
 ## Selected projects
 
 [![Eqwitty Open Diligence Standard: company evidence, research, financial reconciliation, risk and valuation, and evidence-linked assessment.](assets/diligence.svg)](https://github.com/jagdeepisb/tryeqwitty)
@@ -9,3 +7,5 @@
 [![Create a Pitch Deck: business materials, evidence and economics, investor narrative, visual design and editable presentation.](assets/pitch-deck.svg)](https://github.com/jagdeepisb/create-pitch-deck)
 
 [Creation prompt](https://github.com/jagdeepisb/create-pitch-deck/blob/main/prompts/create-pitch-deck.md) · [Creation workflow](https://github.com/jagdeepisb/create-pitch-deck/blob/main/workflows/create.md) · [Latest release](https://github.com/jagdeepisb/create-pitch-deck/releases/latest)
+
+![A continuous blue mathematical animation through a probability lattice, welcome and home in cursive, an optimisation surface, a centred jagdeep signature and harmonic waves](possibility.webp)
