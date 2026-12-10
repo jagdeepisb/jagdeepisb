@@ -1,17 +1,26 @@
 {
   "github": {
-    "at": null,
-    "values": null,
+    "at": "2026-12-10T18:32:51.509Z",
+    "values": {
+      "projects": 3,
+      "stars": 0,
+      "pushed": 0
+    },
     "stale": false
   },
   "hn": {
-    "at": null,
-    "values": null,
+    "at": "2026-12-10T18:32:51.509Z",
+    "values": {
+      "stories": 1309,
+      "show": 180
+    },
     "stale": false
   },
   "math": {
-    "at": null,
-    "values": null,
+    "at": "2026-12-10T18:32:51.509Z",
+    "values": {
+      "questions": 27
+    },
     "stale": false
   }
 }
