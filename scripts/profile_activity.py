@@ -78,15 +78,8 @@ def metrics(counts, today):
     monday = today-timedelta(days=today.weekday())
     weeks = [monday-timedelta(weeks=i) for i in range(9,-1,-1)]
     totals = [sum(counts[d] for d in days_between(w,min(w+timedelta(days=6),today))) for w in weeks]
-    last = today if counts[today]>0 else today-timedelta(days=1)
-    current = 0
-    while last>=start and counts[last]>0:
-        current += 1
-        last -= timedelta(days=1)
     stats = [
-        ("Current streak", current, "days"),
         ("10-week contributions", sum(totals), ""),
-        ("Active weeks", sum(v>0 for v in totals), "of 10"),
         ("Best week", max(totals), "contributions"),
         ("This week so far", totals[-1], "contributions"),
     ]
@@ -105,7 +98,7 @@ def load_fonts():
 
 def render(weeks, totals, stats, fonts):
     # Exact canonical Eqwitty font glyphs converted to SVG paths; no font fallback.
-    W,H=900,584
+    W,H=900,492
     elements=[]
     def text(s,x,y,size,role="D",color=INK,tracking=.35,max_width=None,center=False):
         f=fonts[role]; gs=f.getGlyphSet(); cmap=f.getBestCmap(); sc=size/f["head"].unitsPerEm
@@ -131,35 +124,33 @@ def render(weeks, totals, stats, fonts):
     text("GITHUB ACTIVITY",40,38,14,"S",LINK,.85,820)
     text("Building cadence",40,84,35,"S",INK,.75,820)
     line(40,105,860,105)
-    # A single stat strip, laid out as two airy rows of up to three values.
+    # Single row of positive metrics.
     for i,(label,val,suffix) in enumerate(stats):
-        row_start=(i//3)*3
-        row_count=min(3,len(stats)-row_start)
-        x=40+(i%3)*(840/row_count); y=134+(i//3)*92
+        x=40+i*(840/len(stats)); y=134
         text(label,x,y,15,"D",MUTED,.35,262)
-        value=f"{val:,}"+(f" {suffix}" if suffix=="of 10" else "")
+        value=f"{val:,}"
         text(value,x,y+39,31,"S",INK,.5,250)
-        if suffix and suffix!="of 10":
+        if suffix:
             text(suffix,x,y+60,13,"D",MUTED,.35,250)
     # If all values are absent, don't publish a misleading empty brag card.
     if not stats: raise ValueError("No positive contribution metrics")
-    line(40,309,860,309)
-    text("Weekly contributions",40,344,22,"S",INK,.5,820)
-    text("Week starting (Monday)",40,370,15,"D",MUTED,.35,820)
+    line(40,217,860,217)
+    text("Weekly contributions",40,252,22,"S",INK,.5,820)
+    text("Week starting (Monday)",40,278,15,"D",MUTED,.35,820)
     # Common linear baseline, sensible scale, exact count atop each bar.
     peak=max(totals)
     if not peak: raise ValueError("No contributions in the ten-week window")
     step=max(1,10**int(math.floor(math.log10(peak)))//2)
     top=math.ceil(peak/step)*step
-    chart_top,base=413,526
+    chart_top,base=321,434
     left,right=40,860; pitch=(right-left)/10
     line(left,base,right,base,RULE)
     for i,(week,val) in enumerate(zip(weeks,totals)):
         cx=left+pitch*(i+.5); ht=val/top*(base-chart_top)
         if ht>0: rect(round(cx-22,2),round(base-ht,2),44,round(ht,2),BLUE if i==9 else TINT)
         text(f"{val:,}",cx,base-ht-9,15,"S",LINK if i==9 else INK,.2,77,True)
-        text(week.strftime("%d %b"),cx,551,13,"D",MUTED,.15,78,True)
-        if i==9: text("This week",cx,571,11,"S",LINK,.2,78,True)
+        text(week.strftime("%d %b"),cx,459,13,"D",MUTED,.15,78,True)
+        if i==9: text("This week",cx,479,11,"S",LINK,.2,78,True)
     desc="; ".join(f"{label}: {v} {suffix}".strip() for label,v,suffix in stats)
     desc+=". Weekly totals: "+", ".join(f"{w.isoformat()}: {n}" for w,n in zip(weeks,totals))
     return f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-labelledby="title desc"><title id="title">GitHub activity: Building cadence</title><desc id="desc">{escape(desc)}</desc>{"".join(elements)}</svg>\n'
@@ -194,18 +185,9 @@ def update():
     svg=render(weeks,totals,stats,load_fonts())
     import xml.etree.ElementTree as ET
     ET.fromstring(svg)
-    # Publish a high-resolution raster view for reliable GitHub profile rendering.
-    # The SVG remains the editable vector source with canonical outlined glyphs.
-    import cairosvg
-    from PIL import Image
-    png=cairosvg.svg2png(bytestring=svg.encode("utf-8"),output_width=1800,output_height=1168)
-    with Image.open(BytesIO(png)) as check:
-        if check.format!="PNG" or check.size!=(1800,1168):
-            raise ValueError("Unexpected raster format or dimensions")
-        check.verify()
     readme=ROOT/"README.md"
     old=readme.read_text(encoding="utf-8")
-    block=f'{START}\n\n<img src="assets/github-activity.png" alt="GitHub activity: ten weeks of contributions and current contribution streak" width="900">\n\n{END}'
+    block=f'{START}\n\n<img src="assets/github-activity.svg" alt="GitHub activity: ten-week contributions, best week and this week so far" width="900">\n\n{END}'
     if START in old or END in old:
         if old.count(START)!=1 or old.count(END)!=1 or old.index(START)>old.index(END):
             raise ValueError("Invalid activity section markers")
@@ -215,7 +197,6 @@ def update():
         new=old.rstrip()+"\n\n"+block+"\n"
     # Only publish after complete source validation and successful rendering.
     (ROOT/"assets/github-activity.svg").write_text(svg,encoding="utf-8")
-    (ROOT/"assets/github-activity.png").write_bytes(png)
     readme.write_text(new,encoding="utf-8")
     print("Verified weekly totals:",totals,"metrics:",stats)
 
@@ -225,17 +206,15 @@ def self_test():
     for i in range(15): counts[today-timedelta(days=i)]=2
     w,t,s=metrics(counts,today)
     assert len(t)==10 and sum(t)==30 and t[-1]==10
-    assert all("Longest" not in label for label,_,_ in s)
-    assert dict((label,v) for label,v,_ in s)["Current streak"]==15
-    counts[today]=0
-    assert dict((label,v) for label,v,_ in metrics(counts,today)[2])["Current streak"]==14
+    assert [label for label,_,_ in s]==["10-week contributions","Best week","This week so far"]
+    assert [v for _,v,_ in s]==[30,14,10]
     del counts[today]
     try: metrics(counts,today)
     except ValueError: pass
     else: raise AssertionError("Missing days must fail")
     p=Calendar();p.feed('<td class="ContributionCalendar-day" id="d1" data-date="2026-12-11" data-level="1"></td><tool-tip for="d1">1,234 contributions on December 11th.</tool-tip><td id="d2" data-date="2026-12-10" data-level="0"></td><tool-tip for="d2">No contributions on December 10th.</tool-tip>')
     assert p.result()=={date(2026,12,11):1234,date(2026,12,10):0}
-    print("Calendar parser, streak, week boundaries and missing-day tests passed")
+    print("Calendar parser, three metrics, week boundaries and missing-day tests passed")
 
 if __name__=="__main__":
     self_test() if "--self-test" in sys.argv else update()
