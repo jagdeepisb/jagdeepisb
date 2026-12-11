@@ -14,6 +14,6 @@ Research, methodologies and tools for founders and investors.
 
 <!-- ACTIVITY:START -->
 
-<img src="assets/github-activity.png" alt="GitHub activity: ten weeks of contributions and current contribution streak" width="900">
+<img src="assets/github-activity.svg" alt="GitHub activity: ten-week contributions, best week and this week so far" width="900">
 
 <!-- ACTIVITY:END -->
