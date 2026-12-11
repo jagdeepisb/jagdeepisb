@@ -14,6 +14,6 @@ Research, methodologies and tools for founders and investors.
 
 <!-- ACTIVITY:START -->
 
-[![GitHub activity: ten weeks of contributions and current contribution streak](assets/github-activity.svg)](https://github.com/jagdeepisb?tab=overview)
+<img src="assets/github-activity.png" alt="GitHub activity: ten weeks of contributions and current contribution streak" width="900">
 
 <!-- ACTIVITY:END -->
