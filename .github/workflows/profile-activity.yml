@@ -2,7 +2,7 @@ name: Refresh profile activity
 on:
   workflow_dispatch:
   schedule:
-    - cron: '23 3 * * *'
+    - cron: '23 3,9,15,21 * * *'
   push:
     branches: [main]
     paths:
