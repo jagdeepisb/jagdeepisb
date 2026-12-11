@@ -170,9 +170,30 @@ def render(weeks, totals, stats, fonts):
 def update():
     today=datetime.now(timezone.utc).date()
     start=today-timedelta(days=364)
-    url=f"https://github.com/users/{USER}/contributions?"+urlencode({"from":start.isoformat(),"to":today.isoformat()})
-    p=Calendar(); p.feed(request(url).decode("utf-8"))
-    weeks,totals,stats=metrics(p.result(),today)
+    # GitHub may serve one calendar year per request even when the range
+    # spans December and January. Fetch each year independently.
+    counts={}
+    for year in range(start.year,today.year+1):
+        lo=date(year,1,1)
+        hi=min(date(year,12,31),today)
+        url=f"https://github.com/users/{USER}/contributions?"+urlencode({"from":lo.isoformat(),"to":hi.isoformat()})
+        p=Calendar(); p.feed(request(url).decode("utf-8"))
+        year_counts={d:n for d,n in p.result().items() if lo<=d<=hi}
+        print(f"Calendar {year}: {len(year_counts)} days returned")
+        for d,n in year_counts.items():
+            if d in counts and counts[d]!=n:
+                raise ValueError(f"Conflicting year calendars: {d}")
+            counts[d]=n
+    missing=set(days_between(start,today))-counts.keys()
+    if missing:
+        # The undated public calendar also supplies the rolling past year.
+        p=Calendar(); p.feed(request(f"https://github.com/users/{USER}/contributions").decode("utf-8"))
+        for d,n in p.result().items():
+            if d in missing: counts[d]=n
+    remaining=set(days_between(start,today))-counts.keys()
+    if remaining:
+        print("Missing calendar dates:",", ".join(str(d) for d in sorted(remaining)))
+    weeks,totals,stats=metrics(counts,today)
     svg=render(weeks,totals,stats,load_fonts())
     import xml.etree.ElementTree as ET
     ET.fromstring(svg)
