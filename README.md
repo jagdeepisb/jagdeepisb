@@ -11,3 +11,9 @@ Research, methodologies and tools for founders and investors.
 [![Create a Pitch Deck: business materials, evidence and economics, investor narrative, visual design and editable presentation.](assets/pitch-deck.svg)](https://github.com/jagdeepisb/create-pitch-deck)
 
 [Creation prompt](https://github.com/jagdeepisb/create-pitch-deck/blob/main/prompts/create-pitch-deck.md) · [Creation workflow](https://github.com/jagdeepisb/create-pitch-deck/blob/main/workflows/create.md) · [Latest release](https://github.com/jagdeepisb/create-pitch-deck/releases/latest)
+
+<!-- ACTIVITY:START -->
+
+[![GitHub activity: ten weeks of contributions and current contribution streak](assets/github-activity.svg)](https://github.com/jagdeepisb?tab=overview)
+
+<!-- ACTIVITY:END -->
