@@ -1,0 +1,36 @@
+name: Refresh profile activity
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 3 * * *'
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/profile_activity.py'
+      - '.github/workflows/profile-activity.yml'
+permissions:
+  contents: write
+concurrency:
+  group: profile-activity
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Install renderer and validate calculations
+        run: |
+          python3 -m venv /tmp/profile-venv
+          /tmp/profile-venv/bin/pip install fonttools==4.58.0
+          /tmp/profile-venv/bin/python scripts/profile_activity.py --self-test
+      - name: Fetch and render real activity
+        run: /tmp/profile-venv/bin/python scripts/profile_activity.py
+      - name: Publish changed chart
+        run: |
+          git add README.md assets/github-activity.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Refresh profile activity chart"
+          git push origin HEAD:main
