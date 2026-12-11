@@ -78,10 +78,6 @@ def metrics(counts, today):
     monday = today-timedelta(days=today.weekday())
     weeks = [monday-timedelta(weeks=i) for i in range(9,-1,-1)]
     totals = [sum(counts[d] for d in days_between(w,min(w+timedelta(days=6),today))) for w in weeks]
-    run = longest = 0
-    for d in dates:
-        run = run+1 if counts[d]>0 else 0
-        longest = max(longest,run)
     last = today if counts[today]>0 else today-timedelta(days=1)
     current = 0
     while last>=start and counts[last]>0:
@@ -92,7 +88,6 @@ def metrics(counts, today):
         ("10-week contributions", sum(totals), ""),
         ("Active weeks", sum(v>0 for v in totals), "of 10"),
         ("Best week", max(totals), "contributions"),
-        ("Longest streak (1 year)", longest, "days"),
         ("This week so far", totals[-1], "contributions"),
     ]
     # Do not promote zero-valued headline metrics; retain honest zero bars.
@@ -138,7 +133,9 @@ def render(weeks, totals, stats, fonts):
     line(40,105,860,105)
     # A single stat strip, laid out as two airy rows of up to three values.
     for i,(label,val,suffix) in enumerate(stats):
-        x=40+(i%3)*280; y=134+(i//3)*92
+        row_start=(i//3)*3
+        row_count=min(3,len(stats)-row_start)
+        x=40+(i%3)*(840/row_count); y=134+(i//3)*92
         text(label,x,y,15,"D",MUTED,.35,262)
         value=f"{val:,}"+(f" {suffix}" if suffix=="of 10" else "")
         text(value,x,y+39,31,"S",INK,.5,250)
@@ -218,6 +215,7 @@ def self_test():
     for i in range(15): counts[today-timedelta(days=i)]=2
     w,t,s=metrics(counts,today)
     assert len(t)==10 and sum(t)==30 and t[-1]==10
+    assert all("Longest" not in label for label,_,_ in s)
     assert dict((label,v) for label,v,_ in s)["Current streak"]==15
     counts[today]=0
     assert dict((label,v) for label,v,_ in metrics(counts,today)[2])["Current streak"]==14
