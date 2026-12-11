@@ -194,9 +194,18 @@ def update():
     svg=render(weeks,totals,stats,load_fonts())
     import xml.etree.ElementTree as ET
     ET.fromstring(svg)
+    # Publish a high-resolution raster view for reliable GitHub profile rendering.
+    # The SVG remains the editable vector source with canonical outlined glyphs.
+    import cairosvg
+    from PIL import Image
+    png=cairosvg.svg2png(bytestring=svg.encode("utf-8"),output_width=1800,output_height=1168)
+    with Image.open(BytesIO(png)) as check:
+        if check.format!="PNG" or check.size!=(1800,1168):
+            raise ValueError("Unexpected raster format or dimensions")
+        check.verify()
     readme=ROOT/"README.md"
     old=readme.read_text(encoding="utf-8")
-    block=f'{START}\n\n[![GitHub activity: ten weeks of contributions and current contribution streak](assets/github-activity.svg)](https://github.com/{USER}?tab=overview)\n\n{END}'
+    block=f'{START}\n\n<img src="assets/github-activity.png" alt="GitHub activity: ten weeks of contributions and current contribution streak" width="900">\n\n{END}'
     if START in old or END in old:
         if old.count(START)!=1 or old.count(END)!=1 or old.index(START)>old.index(END):
             raise ValueError("Invalid activity section markers")
@@ -206,6 +215,7 @@ def update():
         new=old.rstrip()+"\n\n"+block+"\n"
     # Only publish after complete source validation and successful rendering.
     (ROOT/"assets/github-activity.svg").write_text(svg,encoding="utf-8")
+    (ROOT/"assets/github-activity.png").write_bytes(png)
     readme.write_text(new,encoding="utf-8")
     print("Verified weekly totals:",totals,"metrics:",stats)
 

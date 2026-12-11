@@ -22,13 +22,13 @@ jobs:
       - name: Install renderer and validate calculations
         run: |
           python3 -m venv /tmp/profile-venv
-          /tmp/profile-venv/bin/pip install fonttools==4.58.0
+          /tmp/profile-venv/bin/pip install fonttools==4.58.0 cairosvg==2.7.1
           /tmp/profile-venv/bin/python scripts/profile_activity.py --self-test
       - name: Fetch and render real activity
         run: /tmp/profile-venv/bin/python scripts/profile_activity.py
       - name: Publish changed chart
         run: |
-          git add README.md assets/github-activity.svg
+          git add README.md assets/github-activity.svg assets/github-activity.png
           if git diff --cached --quiet; then exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
