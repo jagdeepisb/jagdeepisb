@@ -34,3 +34,4 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git commit -m "Refresh profile activity chart"
           git push origin HEAD:main
+# Manual refresh requested on 2026-12-12.
