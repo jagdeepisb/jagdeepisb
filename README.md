@@ -20,12 +20,13 @@ Turn business records into an editable presentation with sourced claims.
 
 [Pitch deck prompt · v0.1.1](https://github.com/jagdeepisb/eqwitty-create-pitch-deck/blob/v0.1.1/prompts/create-pitch-deck.md) · [Creation workflow](https://github.com/jagdeepisb/eqwitty-create-pitch-deck/blob/v0.1.1/workflows/create.md) · [Latest release](https://github.com/jagdeepisb/eqwitty-create-pitch-deck/releases/latest)
 
+- [**Develop Your Business**](https://github.com/jagdeepisb/eqwitty-develop-your-business) · [Prompt](https://github.com/jagdeepisb/eqwitty-develop-your-business/blob/v0.1.0/prompts/website.md) · [v0.1.0](https://github.com/jagdeepisb/eqwitty-develop-your-business/releases/latest)  
+  Choose a customer, pricing or product experiment.
+
 ## Educational previews
 
 Use these methods for working drafts. Check the evidence and calculations before making decisions. Each prompt requests the published preview when no stable release is available.
 
-- [**Develop Your Business**](https://github.com/jagdeepisb/eqwitty-develop-your-business) · [Prompt](https://github.com/jagdeepisb/eqwitty-develop-your-business/blob/v0.1.0-preview.3/prompts/website.md) · [v0.1.0-preview.3](https://github.com/jagdeepisb/eqwitty-develop-your-business/releases/tag/v0.1.0-preview.3)  
-  Choose a customer, pricing or product experiment.
 - [**Create Financial Model**](https://github.com/jagdeepisb/eqwitty-create-financial-model) · [Prompt](https://github.com/jagdeepisb/eqwitty-create-financial-model/blob/v0.1.0-preview.3/prompts/website.md) · [v0.1.0-preview.3](https://github.com/jagdeepisb/eqwitty-create-financial-model/releases/tag/v0.1.0-preview.3)  
   Model revenue, costs and cash under different assumptions.
 - [**Evaluate Capital Needs**](https://github.com/jagdeepisb/eqwitty-evaluate-capital-needs) · [Prompt](https://github.com/jagdeepisb/eqwitty-evaluate-capital-needs/blob/v0.1.0-preview.3/prompts/website.md) · [v0.1.0-preview.3](https://github.com/jagdeepisb/eqwitty-evaluate-capital-needs/releases/tag/v0.1.0-preview.3)  
