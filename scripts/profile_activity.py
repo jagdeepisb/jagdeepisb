@@ -14,8 +14,8 @@ from fontTools.pens.svgPathPen import SVGPathPen
 
 ROOT = Path(__file__).resolve().parents[1]
 USER = "jagdeepisb"
-PIN = "74e49465c2434e3d075bda472b275a16b84751ab"
-FONT_BASE = f"https://raw.githubusercontent.com/jagdeepisb/tryeqwitty/{PIN}/report-kit/fonts/"
+PIN = "1f9ca2f3aa37acb341a67ff0b844067a711c7790"
+FONT_BASE = f"https://raw.githubusercontent.com/jagdeepisb/eqwitty-evaluate-a-business/{PIN}/report-kit/fonts/"
 FONT_FILES = {
     "S": ("SpaceGrotesk-Bold.ttf", "f8eb245d1ec7fd02d77f5a9b55ef6afc4c9ed1c1"),
     "D": ("DMSans-Regular.ttf", "9b1d3099a7b431b026c597c5b41be79a155adc62"),
@@ -195,12 +195,27 @@ def update():
         new=left+block+right
     else:
         new=old.rstrip()+"\n\n"+block+"\n"
+    if new.partition(START)[0] != old.partition(START)[0] or new.partition(END)[2] != old.partition(END)[2]:
+        raise ValueError("Unexpected edits outside the activity section")
     # Only publish after complete source validation and successful rendering.
     (ROOT/"assets/github-activity.svg").write_text(svg,encoding="utf-8")
     readme.write_text(new,encoding="utf-8")
     print("Verified weekly totals:",totals,"metrics:",stats)
 
+def check_profile():
+    import xml.etree.ElementTree as ET
+    readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    assert readme.count(START) == readme.count(END) == 1
+    assert readme.index(START) < readme.index(END)
+    assert not re.search(r"jagdeepisb/(?:tryeqwitty|create-pitch-deck)(?:/|\b)", readme + FONT_BASE, re.I)
+    assert len(set(re.findall(r"github.com/jagdeepisb/(eqwitty-[a-z-]+)", readme))) == 9
+    for asset in re.findall(r'assets/[a-z-]+[.]svg', readme):
+        ET.parse(ROOT / asset)
+    assert readme.count("/releases/tag/v0.1.0-preview.2") == 7
+
+
 def self_test():
+    check_profile()
     today=date(2026,12,11)
     counts={d:0 for d in days_between(today-timedelta(days=364),today)}
     for i in range(15): counts[today-timedelta(days=i)]=2

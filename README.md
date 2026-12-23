@@ -1,16 +1,41 @@
 <a href="https://tryeqwitty.com"><img src="assets/eqwitty-wordmark.svg" alt="eqwitty." width="221" height="66"></a>
 
-Research, methodologies and tools for founders and investors.
+I build Eqwitty to help founders and investors check business claims, plan funding and prepare for diligence.
 
-[**tryeqwitty.com**](https://tryeqwitty.com)
+[Browse all prompts](https://tryeqwitty.com/resources) · [Explore the methods](https://tryeqwitty.com/methodology) · [Gather company materials](https://tryeqwitty.com/company-materials)
 
-[![Eqwitty Open Diligence Standard: company evidence, research, financial reconciliation, risk and valuation, and evidence-linked assessment.](assets/diligence.svg)](https://github.com/jagdeepisb/tryeqwitty)
+## Stable methods
 
-[Evaluation prompt](https://github.com/jagdeepisb/tryeqwitty/blob/main/prompts/evaluate.md) · [Worked example](https://github.com/jagdeepisb/tryeqwitty/blob/main/examples/monzo-fy2026.md) · [Latest release](https://github.com/jagdeepisb/tryeqwitty/releases/latest)
+[![Evaluate a Business](assets/diligence.svg)](https://github.com/jagdeepisb/eqwitty-evaluate-a-business)
 
-[![Create a Pitch Deck: business materials, evidence and economics, investor narrative, visual design and editable presentation.](assets/pitch-deck.svg)](https://github.com/jagdeepisb/create-pitch-deck)
+Check the evidence behind growth, cash needs and valuation before investing.
 
-[Creation prompt](https://github.com/jagdeepisb/create-pitch-deck/blob/main/prompts/create-pitch-deck.md) · [Creation workflow](https://github.com/jagdeepisb/create-pitch-deck/blob/main/workflows/create.md) · [Latest release](https://github.com/jagdeepisb/create-pitch-deck/releases/latest)
+[Copy the evaluation prompt](https://github.com/jagdeepisb/eqwitty-evaluate-a-business/blob/main/prompts/evaluate.md) · [Worked example](https://github.com/jagdeepisb/eqwitty-evaluate-a-business/blob/main/examples/monzo-fy2026.md) · [Latest release](https://github.com/jagdeepisb/eqwitty-evaluate-a-business/releases/latest)
+
+[![Create a Pitch Deck](assets/pitch-deck.svg)](https://github.com/jagdeepisb/eqwitty-create-pitch-deck)
+
+Turn business records into an editable presentation with sourced claims.
+
+[Copy the deck prompt](https://github.com/jagdeepisb/eqwitty-create-pitch-deck/blob/main/prompts/create-pitch-deck.md) · [Creation workflow](https://github.com/jagdeepisb/eqwitty-create-pitch-deck/blob/main/workflows/create.md) · [Latest release](https://github.com/jagdeepisb/eqwitty-create-pitch-deck/releases/latest)
+
+## Educational previews
+
+Use these methods for working drafts. Check the evidence and calculations before making decisions. To use the published preview, include its version with the prompt.
+
+- [**Develop Your Business**](https://github.com/jagdeepisb/eqwitty-develop-your-business) · [Prompt](https://github.com/jagdeepisb/eqwitty-develop-your-business/blob/v0.1.0-preview.2/prompts/website.md) · [v0.1.0-preview.2](https://github.com/jagdeepisb/eqwitty-develop-your-business/releases/tag/v0.1.0-preview.2)  
+  Choose a customer, pricing or product experiment.
+- [**Create Financial Model**](https://github.com/jagdeepisb/eqwitty-create-financial-model) · [Prompt](https://github.com/jagdeepisb/eqwitty-create-financial-model/blob/v0.1.0-preview.2/prompts/website.md) · [v0.1.0-preview.2](https://github.com/jagdeepisb/eqwitty-create-financial-model/releases/tag/v0.1.0-preview.2)  
+  Model revenue, costs and cash under different assumptions.
+- [**Evaluate Capital Needs**](https://github.com/jagdeepisb/eqwitty-evaluate-capital-needs) · [Prompt](https://github.com/jagdeepisb/eqwitty-evaluate-capital-needs/blob/v0.1.0-preview.2/prompts/website.md) · [v0.1.0-preview.2](https://github.com/jagdeepisb/eqwitty-evaluate-capital-needs/releases/tag/v0.1.0-preview.2)  
+  Estimate when cash runs short and compare funding options.
+- [**Understand Your Valuation**](https://github.com/jagdeepisb/eqwitty-understand-your-valuation) · [Prompt](https://github.com/jagdeepisb/eqwitty-understand-your-valuation/blob/v0.1.0-preview.2/prompts/website.md) · [v0.1.0-preview.2](https://github.com/jagdeepisb/eqwitty-understand-your-valuation/releases/tag/v0.1.0-preview.2)  
+  Test valuation assumptions and ownership dilution.
+- [**Prepare Data Room**](https://github.com/jagdeepisb/eqwitty-prepare-data-room) · [Prompt](https://github.com/jagdeepisb/eqwitty-prepare-data-room/blob/v0.1.0-preview.2/prompts/website.md) · [v0.1.0-preview.2](https://github.com/jagdeepisb/eqwitty-prepare-data-room/releases/tag/v0.1.0-preview.2)  
+  Index documents and flag gaps or access restrictions.
+- [**Prepare for Diligence**](https://github.com/jagdeepisb/eqwitty-prepare-for-diligence) · [Prompt](https://github.com/jagdeepisb/eqwitty-prepare-for-diligence/blob/v0.1.0-preview.2/prompts/website.md) · [v0.1.0-preview.2](https://github.com/jagdeepisb/eqwitty-prepare-for-diligence/releases/tag/v0.1.0-preview.2)  
+  Rehearse investor questions and identify missing proof.
+- [**Optimize Your Operations**](https://github.com/jagdeepisb/eqwitty-optimize-your-operations) · [Prompt](https://github.com/jagdeepisb/eqwitty-optimize-your-operations/blob/v0.1.0-preview.2/prompts/website.md) · [v0.1.0-preview.2](https://github.com/jagdeepisb/eqwitty-optimize-your-operations/releases/tag/v0.1.0-preview.2)  
+  Find bottlenecks and test the payback from proposed changes.
 
 <!-- ACTIVITY:START -->
 
