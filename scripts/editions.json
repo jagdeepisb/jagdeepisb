@@ -1,0 +1,38 @@
+{
+  "eqwitty-evaluate-a-business": [
+    "v2.2.3",
+    "prompts/evaluate.md"
+  ],
+  "eqwitty-create-pitch-deck": [
+    "v0.1.1",
+    "prompts/create-pitch-deck.md"
+  ],
+  "eqwitty-develop-your-business": [
+    "v0.1.0-preview.3",
+    "prompts/website.md"
+  ],
+  "eqwitty-create-financial-model": [
+    "v0.1.0-preview.3",
+    "prompts/website.md"
+  ],
+  "eqwitty-evaluate-capital-needs": [
+    "v0.1.0-preview.3",
+    "prompts/website.md"
+  ],
+  "eqwitty-understand-your-valuation": [
+    "v0.1.0-preview.3",
+    "prompts/website.md"
+  ],
+  "eqwitty-prepare-data-room": [
+    "v0.1.0-preview.3",
+    "prompts/website.md"
+  ],
+  "eqwitty-prepare-for-diligence": [
+    "v0.1.0-preview.3",
+    "prompts/website.md"
+  ],
+  "eqwitty-optimize-your-operations": [
+    "v0.1.0-preview.3",
+    "prompts/website.md"
+  ]
+}

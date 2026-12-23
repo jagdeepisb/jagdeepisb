@@ -4,19 +4,21 @@ I build Eqwitty to help founders and investors check business claims, plan fundi
 
 [Browse all prompts](https://tryeqwitty.com/resources) · [Explore the methods](https://tryeqwitty.com/methodology) · [Gather company materials](https://tryeqwitty.com/company-materials)
 
+Choose a task, copy its prompt and add your files in a private workspace you trust. Keep company records out of public issues and comments.
+
 ## Stable methods
 
 [![Evaluate a Business](assets/diligence.svg)](https://github.com/jagdeepisb/eqwitty-evaluate-a-business)
 
 Check the evidence behind growth, cash needs and valuation before investing.
 
-[Copy the evaluation prompt](https://github.com/jagdeepisb/eqwitty-evaluate-a-business/blob/main/prompts/evaluate.md) · [Worked example](https://github.com/jagdeepisb/eqwitty-evaluate-a-business/blob/main/examples/monzo-fy2026.md) · [Latest release](https://github.com/jagdeepisb/eqwitty-evaluate-a-business/releases/latest)
+[Evaluation prompt · v2.2.3](https://github.com/jagdeepisb/eqwitty-evaluate-a-business/blob/v2.2.3/prompts/evaluate.md) · [Worked example](https://github.com/jagdeepisb/eqwitty-evaluate-a-business/blob/v2.2.3/examples/monzo-fy2026.md) · [Latest release](https://github.com/jagdeepisb/eqwitty-evaluate-a-business/releases/latest)
 
 [![Create a Pitch Deck](assets/pitch-deck.svg)](https://github.com/jagdeepisb/eqwitty-create-pitch-deck)
 
 Turn business records into an editable presentation with sourced claims.
 
-[Copy the deck prompt](https://github.com/jagdeepisb/eqwitty-create-pitch-deck/blob/main/prompts/create-pitch-deck.md) · [Creation workflow](https://github.com/jagdeepisb/eqwitty-create-pitch-deck/blob/main/workflows/create.md) · [Latest release](https://github.com/jagdeepisb/eqwitty-create-pitch-deck/releases/latest)
+[Pitch deck prompt · v0.1.1](https://github.com/jagdeepisb/eqwitty-create-pitch-deck/blob/v0.1.1/prompts/create-pitch-deck.md) · [Creation workflow](https://github.com/jagdeepisb/eqwitty-create-pitch-deck/blob/v0.1.1/workflows/create.md) · [Latest release](https://github.com/jagdeepisb/eqwitty-create-pitch-deck/releases/latest)
 
 ## Educational previews
 

@@ -8,7 +8,7 @@ from urllib.request import Request, urlopen
 from urllib.parse import urlencode
 from xml.sax.saxutils import escape
 from hashlib import sha1
-import math, re, sys
+import json, math, re, sys
 from fontTools.ttLib import TTFont
 from fontTools.pens.svgPathPen import SVGPathPen
 
@@ -211,7 +211,20 @@ def check_profile():
     assert len(set(re.findall(r"github.com/jagdeepisb/(eqwitty-[a-z-]+)", readme))) == 9
     for asset in re.findall(r'assets/[a-z-]+[.]svg', readme):
         ET.parse(ROOT / asset)
-    assert readme.count("/releases/tag/v0.1.0-preview.3") == 7
+    editions = json.loads((ROOT / "scripts" / "editions.json").read_text(encoding="utf-8"))
+    assert len(editions) == 9
+    stable, _, previews = readme.partition("## Educational previews")
+    for name, edition in editions.items():
+        version, prompt = edition
+        assert re.fullmatch(r"v[0-9]+[.][0-9]+[.][0-9]+(?:-preview[.][0-9]+)?", version)
+        preview = "-preview." in version
+        section = previews if preview else stable
+        base = f"https://github.com/{USER}/{name}"
+        release = f"tag/{version}" if preview else "latest"
+        assert section.count(f"({base}/blob/{version}/{prompt})") == 1, name
+        assert section.count(f"({base}/releases/{release})") == 1, name
+        assert readme.count(f"({base}/releases/") == 1, name
+        assert readme.count(f"({base})") == 1, name
 
 
 def self_test():
