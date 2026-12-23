@@ -211,7 +211,7 @@ def check_profile():
     assert len(set(re.findall(r"github.com/jagdeepisb/(eqwitty-[a-z-]+)", readme))) == 9
     for asset in re.findall(r'assets/[a-z-]+[.]svg', readme):
         ET.parse(ROOT / asset)
-    assert readme.count("/releases/tag/v0.1.0-preview.2") == 7
+    assert readme.count("/releases/tag/v0.1.0-preview.3") == 7
 
 
 def self_test():
