@@ -6,7 +6,9 @@ I build Eqwitty to help founders and investors check business claims, plan fundi
 
 Choose a task, copy its prompt and add your files in a private workspace you trust. Keep company records out of public issues and comments.
 
-## Stable methods
+## Nine stable methods
+
+Use the results as working drafts. Check sources, calculations and permissions before making decisions or sharing files.
 
 [![Evaluate a Business](assets/diligence.svg)](https://github.com/jagdeepisb/eqwitty-evaluate-a-business)
 
@@ -26,19 +28,15 @@ Turn business records into an editable presentation with sourced claims.
 - [**Create Financial Model**](https://github.com/jagdeepisb/eqwitty-create-financial-model) · [Prompt](https://github.com/jagdeepisb/eqwitty-create-financial-model/blob/v0.1.0/prompts/website.md) · [v0.1.0](https://github.com/jagdeepisb/eqwitty-create-financial-model/releases/latest)  
   Model revenue, costs and cash under different assumptions.
 
-## Educational previews
-
-Use these methods for working drafts. Check the evidence and calculations before making decisions. Each prompt requests the published preview when no stable release is available.
-
-- [**Evaluate Capital Needs**](https://github.com/jagdeepisb/eqwitty-evaluate-capital-needs) · [Prompt](https://github.com/jagdeepisb/eqwitty-evaluate-capital-needs/blob/v0.1.0-preview.3/prompts/website.md) · [v0.1.0-preview.3](https://github.com/jagdeepisb/eqwitty-evaluate-capital-needs/releases/tag/v0.1.0-preview.3)  
+- [**Evaluate Capital Needs**](https://github.com/jagdeepisb/eqwitty-evaluate-capital-needs) · [Prompt](https://github.com/jagdeepisb/eqwitty-evaluate-capital-needs/blob/v0.1.0/prompts/website.md) · [v0.1.0](https://github.com/jagdeepisb/eqwitty-evaluate-capital-needs/releases/latest)  
   Estimate when cash runs short and compare funding options.
-- [**Understand Your Valuation**](https://github.com/jagdeepisb/eqwitty-understand-your-valuation) · [Prompt](https://github.com/jagdeepisb/eqwitty-understand-your-valuation/blob/v0.1.0-preview.3/prompts/website.md) · [v0.1.0-preview.3](https://github.com/jagdeepisb/eqwitty-understand-your-valuation/releases/tag/v0.1.0-preview.3)  
+- [**Understand Your Valuation**](https://github.com/jagdeepisb/eqwitty-understand-your-valuation) · [Prompt](https://github.com/jagdeepisb/eqwitty-understand-your-valuation/blob/v0.1.0/prompts/website.md) · [v0.1.0](https://github.com/jagdeepisb/eqwitty-understand-your-valuation/releases/latest)  
   Test valuation assumptions and ownership dilution.
-- [**Prepare Data Room**](https://github.com/jagdeepisb/eqwitty-prepare-data-room) · [Prompt](https://github.com/jagdeepisb/eqwitty-prepare-data-room/blob/v0.1.0-preview.3/prompts/website.md) · [v0.1.0-preview.3](https://github.com/jagdeepisb/eqwitty-prepare-data-room/releases/tag/v0.1.0-preview.3)  
+- [**Prepare Data Room**](https://github.com/jagdeepisb/eqwitty-prepare-data-room) · [Prompt](https://github.com/jagdeepisb/eqwitty-prepare-data-room/blob/v0.1.0/prompts/website.md) · [v0.1.0](https://github.com/jagdeepisb/eqwitty-prepare-data-room/releases/latest)  
   Index documents and flag gaps or access restrictions.
-- [**Prepare for Diligence**](https://github.com/jagdeepisb/eqwitty-prepare-for-diligence) · [Prompt](https://github.com/jagdeepisb/eqwitty-prepare-for-diligence/blob/v0.1.0-preview.3/prompts/website.md) · [v0.1.0-preview.3](https://github.com/jagdeepisb/eqwitty-prepare-for-diligence/releases/tag/v0.1.0-preview.3)  
+- [**Prepare for Diligence**](https://github.com/jagdeepisb/eqwitty-prepare-for-diligence) · [Prompt](https://github.com/jagdeepisb/eqwitty-prepare-for-diligence/blob/v0.1.0/prompts/website.md) · [v0.1.0](https://github.com/jagdeepisb/eqwitty-prepare-for-diligence/releases/latest)  
   Rehearse investor questions and identify missing proof.
-- [**Optimize Your Operations**](https://github.com/jagdeepisb/eqwitty-optimize-your-operations) · [Prompt](https://github.com/jagdeepisb/eqwitty-optimize-your-operations/blob/v0.1.0-preview.3/prompts/website.md) · [v0.1.0-preview.3](https://github.com/jagdeepisb/eqwitty-optimize-your-operations/releases/tag/v0.1.0-preview.3)  
+- [**Optimize Your Operations**](https://github.com/jagdeepisb/eqwitty-optimize-your-operations) · [Prompt](https://github.com/jagdeepisb/eqwitty-optimize-your-operations/blob/v0.1.0/prompts/website.md) · [v0.1.0](https://github.com/jagdeepisb/eqwitty-optimize-your-operations/releases/latest)  
   Find bottlenecks and test the payback from proposed changes.
 
 <!-- ACTIVITY:START -->
