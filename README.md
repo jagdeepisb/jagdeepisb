@@ -22,22 +22,47 @@ Turn business records into an editable presentation with sourced claims.
 
 [Pitch deck prompt · v0.1.2](https://github.com/jagdeepisb/eqwitty-create-pitch-deck/blob/v0.1.2/prompts/create-pitch-deck.md) · [Creation workflow](https://github.com/jagdeepisb/eqwitty-create-pitch-deck/blob/v0.1.2/workflows/create.md) · [Latest release](https://github.com/jagdeepisb/eqwitty-create-pitch-deck/releases/latest)
 
-- [**Develop Your Business**](https://github.com/jagdeepisb/eqwitty-develop-your-business) · [Prompt](https://github.com/jagdeepisb/eqwitty-develop-your-business/blob/v0.1.0/prompts/website.md) · [v0.1.0](https://github.com/jagdeepisb/eqwitty-develop-your-business/releases/latest)  
-  Choose a customer, pricing or product experiment.
+[![Develop Your Business](assets/business-development.svg)](https://github.com/jagdeepisb/eqwitty-develop-your-business)
 
-- [**Create Financial Model**](https://github.com/jagdeepisb/eqwitty-create-financial-model) · [Prompt](https://github.com/jagdeepisb/eqwitty-create-financial-model/blob/v0.1.0/prompts/website.md) · [v0.1.0](https://github.com/jagdeepisb/eqwitty-create-financial-model/releases/latest)  
-  Model revenue, costs and cash under different assumptions.
+Choose a customer, pricing or product experiment.
 
-- [**Evaluate Capital Needs**](https://github.com/jagdeepisb/eqwitty-evaluate-capital-needs) · [Prompt](https://github.com/jagdeepisb/eqwitty-evaluate-capital-needs/blob/v0.1.0/prompts/website.md) · [v0.1.0](https://github.com/jagdeepisb/eqwitty-evaluate-capital-needs/releases/latest)  
-  Estimate when cash runs short and compare funding options.
-- [**Understand Your Valuation**](https://github.com/jagdeepisb/eqwitty-understand-your-valuation) · [Prompt](https://github.com/jagdeepisb/eqwitty-understand-your-valuation/blob/v0.1.0/prompts/website.md) · [v0.1.0](https://github.com/jagdeepisb/eqwitty-understand-your-valuation/releases/latest)  
-  Test valuation assumptions and ownership dilution.
-- [**Prepare Data Room**](https://github.com/jagdeepisb/eqwitty-prepare-data-room) · [Prompt](https://github.com/jagdeepisb/eqwitty-prepare-data-room/blob/v0.1.0/prompts/website.md) · [v0.1.0](https://github.com/jagdeepisb/eqwitty-prepare-data-room/releases/latest)  
-  Index documents and flag gaps or access restrictions.
-- [**Prepare for Diligence**](https://github.com/jagdeepisb/eqwitty-prepare-for-diligence) · [Prompt](https://github.com/jagdeepisb/eqwitty-prepare-for-diligence/blob/v0.1.0/prompts/website.md) · [v0.1.0](https://github.com/jagdeepisb/eqwitty-prepare-for-diligence/releases/latest)  
-  Rehearse investor questions and identify missing proof.
-- [**Optimize Your Operations**](https://github.com/jagdeepisb/eqwitty-optimize-your-operations) · [Prompt](https://github.com/jagdeepisb/eqwitty-optimize-your-operations/blob/v0.1.0/prompts/website.md) · [v0.1.0](https://github.com/jagdeepisb/eqwitty-optimize-your-operations/releases/latest)  
-  Find bottlenecks and test the payback from proposed changes.
+[Business development prompt · v0.1.0](https://github.com/jagdeepisb/eqwitty-develop-your-business/blob/v0.1.0/prompts/website.md) · [Worked example](https://github.com/jagdeepisb/eqwitty-develop-your-business/blob/v0.1.0/examples/worked-example.md) · [Latest release](https://github.com/jagdeepisb/eqwitty-develop-your-business/releases/latest)
+
+[![Create a Financial Model](assets/financial-model.svg)](https://github.com/jagdeepisb/eqwitty-create-financial-model)
+
+Model revenue, costs and cash under different assumptions.
+
+[Financial model prompt · v0.1.0](https://github.com/jagdeepisb/eqwitty-create-financial-model/blob/v0.1.0/prompts/website.md) · [Worked example](https://github.com/jagdeepisb/eqwitty-create-financial-model/blob/v0.1.0/examples/worked-example.md) · [Latest release](https://github.com/jagdeepisb/eqwitty-create-financial-model/releases/latest)
+
+[![Evaluate Your Capital Needs](assets/capital-needs.svg)](https://github.com/jagdeepisb/eqwitty-evaluate-capital-needs)
+
+Estimate when cash runs short and compare funding options.
+
+[Capital needs prompt · v0.1.0](https://github.com/jagdeepisb/eqwitty-evaluate-capital-needs/blob/v0.1.0/prompts/website.md) · [Worked example](https://github.com/jagdeepisb/eqwitty-evaluate-capital-needs/blob/v0.1.0/examples/worked-example.md) · [Latest release](https://github.com/jagdeepisb/eqwitty-evaluate-capital-needs/releases/latest)
+
+[![Understand Your Valuation](assets/valuation.svg)](https://github.com/jagdeepisb/eqwitty-understand-your-valuation)
+
+Test valuation assumptions and ownership dilution.
+
+[Valuation prompt · v0.1.0](https://github.com/jagdeepisb/eqwitty-understand-your-valuation/blob/v0.1.0/prompts/website.md) · [Worked example](https://github.com/jagdeepisb/eqwitty-understand-your-valuation/blob/v0.1.0/examples/worked-example.md) · [Latest release](https://github.com/jagdeepisb/eqwitty-understand-your-valuation/releases/latest)
+
+[![Prepare Your Data Room](assets/data-room.svg)](https://github.com/jagdeepisb/eqwitty-prepare-data-room)
+
+Index documents and flag gaps or access restrictions.
+
+[Data room prompt · v0.1.0](https://github.com/jagdeepisb/eqwitty-prepare-data-room/blob/v0.1.0/prompts/website.md) · [Worked example](https://github.com/jagdeepisb/eqwitty-prepare-data-room/blob/v0.1.0/examples/worked-example.md) · [Latest release](https://github.com/jagdeepisb/eqwitty-prepare-data-room/releases/latest)
+
+[![Prepare for Due Diligence](assets/diligence-preparation.svg)](https://github.com/jagdeepisb/eqwitty-prepare-for-diligence)
+
+Rehearse investor questions and identify missing proof.
+
+[Diligence preparation prompt · v0.1.0](https://github.com/jagdeepisb/eqwitty-prepare-for-diligence/blob/v0.1.0/prompts/website.md) · [Worked example](https://github.com/jagdeepisb/eqwitty-prepare-for-diligence/blob/v0.1.0/examples/worked-example.md) · [Latest release](https://github.com/jagdeepisb/eqwitty-prepare-for-diligence/releases/latest)
+
+[![Optimize Your Operations](assets/operations.svg)](https://github.com/jagdeepisb/eqwitty-optimize-your-operations)
+
+Find bottlenecks and test the payback from proposed changes.
+
+[Operations prompt · v0.1.0](https://github.com/jagdeepisb/eqwitty-optimize-your-operations/blob/v0.1.0/prompts/website.md) · [Worked example](https://github.com/jagdeepisb/eqwitty-optimize-your-operations/blob/v0.1.0/examples/worked-example.md) · [Latest release](https://github.com/jagdeepisb/eqwitty-optimize-your-operations/releases/latest)
 
 <!-- ACTIVITY:START -->
 
