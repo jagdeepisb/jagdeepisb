@@ -14,13 +14,13 @@ Use the results as working drafts. Check sources, calculations and permissions b
 
 Check the evidence behind growth, cash needs and valuation before investing.
 
-[Evaluation prompt · v2.2.3](https://github.com/jagdeepisb/eqwitty-evaluate-a-business/blob/v2.2.3/prompts/evaluate.md) · [Worked example](https://github.com/jagdeepisb/eqwitty-evaluate-a-business/blob/v2.2.3/examples/monzo-fy2026.md) · [Latest release](https://github.com/jagdeepisb/eqwitty-evaluate-a-business/releases/latest)
+[Evaluation prompt · v2.2.4](https://github.com/jagdeepisb/eqwitty-evaluate-a-business/blob/v2.2.4/prompts/evaluate.md) · [Worked example](https://github.com/jagdeepisb/eqwitty-evaluate-a-business/blob/v2.2.4/examples/monzo-fy2026.md) · [Latest release](https://github.com/jagdeepisb/eqwitty-evaluate-a-business/releases/latest)
 
 [![Create a Pitch Deck](assets/pitch-deck.svg)](https://github.com/jagdeepisb/eqwitty-create-pitch-deck)
 
 Turn business records into an editable presentation with sourced claims.
 
-[Pitch deck prompt · v0.1.1](https://github.com/jagdeepisb/eqwitty-create-pitch-deck/blob/v0.1.1/prompts/create-pitch-deck.md) · [Creation workflow](https://github.com/jagdeepisb/eqwitty-create-pitch-deck/blob/v0.1.1/workflows/create.md) · [Latest release](https://github.com/jagdeepisb/eqwitty-create-pitch-deck/releases/latest)
+[Pitch deck prompt · v0.1.2](https://github.com/jagdeepisb/eqwitty-create-pitch-deck/blob/v0.1.2/prompts/create-pitch-deck.md) · [Creation workflow](https://github.com/jagdeepisb/eqwitty-create-pitch-deck/blob/v0.1.2/workflows/create.md) · [Latest release](https://github.com/jagdeepisb/eqwitty-create-pitch-deck/releases/latest)
 
 - [**Develop Your Business**](https://github.com/jagdeepisb/eqwitty-develop-your-business) · [Prompt](https://github.com/jagdeepisb/eqwitty-develop-your-business/blob/v0.1.0/prompts/website.md) · [v0.1.0](https://github.com/jagdeepisb/eqwitty-develop-your-business/releases/latest)  
   Choose a customer, pricing or product experiment.

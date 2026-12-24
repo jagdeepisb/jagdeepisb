@@ -1,10 +1,10 @@
 {
   "eqwitty-evaluate-a-business": [
-    "v2.2.3",
+    "v2.2.4",
     "prompts/evaluate.md"
   ],
   "eqwitty-create-pitch-deck": [
-    "v0.1.1",
+    "v0.1.2",
     "prompts/create-pitch-deck.md"
   ],
   "eqwitty-develop-your-business": [
